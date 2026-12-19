@@ -1,6 +1,6 @@
 // ZEXA COMPLETE — configure public IDs only. Never put private API keys here.
-const SUPABASE_URL="YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_PUBLIC_KEY";
+const SUPABASE_URL="https://qvsressfeqchjdtpvlad.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable_qLFXmqAz6TnrEGKWrM4Tzw__5e-OSyI";
 const GOOGLE_CLIENT_ID="YOUR_GOOGLE_OAUTH_WEB_CLIENT_ID";
 const sb=(window.supabase&&SUPABASE_URL.startsWith("https://")&&!SUPABASE_URL.includes("YOUR_"))?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 const $=id=>document.getElementById(id);let user=null,lastAnswer="",googleToken=null,tokenClient=null;
