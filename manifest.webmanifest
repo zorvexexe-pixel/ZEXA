@@ -1,0 +1,17 @@
+{
+  "name": "ZEXA Personal AI Agent",
+  "short_name": "ZEXA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080b15",
+  "theme_color": "#080b15",
+  "description": "Your personal AI agent",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
